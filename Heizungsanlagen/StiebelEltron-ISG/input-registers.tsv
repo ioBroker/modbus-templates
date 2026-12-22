@@ -31,22 +31,22 @@ _address	name	description	unit	type	len	factor	offset	formula	role	room	cw	isSca
 32504	Fehlerstatus	Fehlerstatus		uint16be	1	1	0		value		false	false				
 32505	BUS-Status	BUS-Status		int16be	1	1	0		value		false	false				
 32507	aktiver-Fehler	Letzte Fehlernummer		uint16be	1	1	0		value		false	false				
-33501	VD-Heizen-Tag	WM-Heizen (alle WP) - Tag	kWh	uint16be	1	1	0		value		false	false				
-33502	VD-Heizen-Summe	WM-Heizen (alle WP) - Summe	kWh	uint16be	1	1	0		value		false	false				
-33503	VD-Heizen-Summe-MWh	WM-Heizen (alle WP) - Summe	MWh	uint16be	1	1	0		value		false	false				
-33504	VD-WW-Tag	WM-Warmwasser (alle WP) - Tag	kWh	uint16be	1	1	0		value		false	false				
-33505	VD-WW-Summe	WM-Warmwasser (alle WP) - Summe	kWh	uint16be	1	1	0		value		false	false				
-33506	VD-WW-Summe-MWh	WM-Warmwasser (alle WP) - Summe	MWh	uint16be	1	1	0		value		false	false				
+33501	VD-Heizen-Tag	WM-Heizen (alle WP) - Tag	kWh	uint16be	1	1	0		value.energy.produced		false	false				
+33502	VD-Heizen-Summe	WM-Heizen (alle WP) - Summe	kWh	uint16be	1	1	0		value.energy.produced		false	false				
+33503	VD-Heizen-Summe-MWh	WM-Heizen (alle WP) - Summe	MWh	uint16be	1	1	0		value.energy.produced		false	false				
+33504	VD-WW-Tag	WM-Warmwasser (alle WP) - Tag	kWh	uint16be	1	1	0		value.energy.produced		false	false				
+33505	VD-WW-Summe	WM-Warmwasser (alle WP) - Summe	kWh	uint16be	1	1	0		value.energy.produced		false	false				
+33506	VD-WW-Summe-MWh	WM-Warmwasser (alle WP) - Summe	MWh	uint16be	1	1	0		value.energy.produced		false	false				
 33507	NHZ-Heizen-Summe	NHZ-Heizen (alle WP) - Summe	kWh	uint16be	1	1	0		value		false	false				
 33508	NHZ-Heizen-Summe-MWh	NHZ-Heizen (alle WP) - Summe	MWh	uint16be	1	1	0		value		false	false				
 33509	NHZ-WW-Summe	NHZ-Warmwasser (alle WP) - Summe	kWh	uint16be	1	1	0		value		false	false				
 33510	NHZ-WW-Summe-MWh	NHZ-Warmwasser (alle WP) - Summe	MWh	uint16be	1	1	0		value		false	false				
-33511	VD-Heizen-Leistung-Tag	LA(alle WP) Heizen - Tag	kWh	uint16be	1	1	0		value.power.consumption		false	false				
-33512	VD-Heizen-Leistung-Summe	LA(alle WP) Heizen - Summe	kWh	uint16be	1	1	0		value.power.consumption		false	false				
-33513	VD-Heizen-Leistung-Summe-MWh	LA(alle WP) Heizen - Summe	MWh	uint16be	1	1	0		value.power.consumption		false	false				
-33514	VD-WW-Leistung-Tag	LA(alle WP) Warmwasser - Tag	kWh	uint16be	1	1	0		value.power.consumption		false	false				
-33515	VD-WW-Leistung-Summe	LA(alle WP) Warmwasser - Summe	kWh	uint16be	1	1	0		value.power.consumption		false	false				
-33516	VD-WW-Leistung-Summe-MWh	LA(alle WP) Warmwasser - Summe	MWh	uint16be	1	1	0		value.power.consumption		false	false				
+33511	VD-Heizen-Leistung-Tag	LA(alle WP) Heizen - Tag	kWh	uint16be	1	1	0		value.energy.consumed		false	false				
+33512	VD-Heizen-Leistung-Summe	LA(alle WP) Heizen - Summe	kWh	uint16be	1	1	0		value.energy.consumed		false	false				
+33513	VD-Heizen-Leistung-Summe-MWh	LA(alle WP) Heizen - Summe	MWh	uint16be	1	1	0		value.energy.consumed		false	false				
+33514	VD-WW-Leistung-Tag	LA(alle WP) Warmwasser - Tag	kWh	uint16be	1	1	0		value.energy.consumed		false	false				
+33515	VD-WW-Leistung-Summe	LA(alle WP) Warmwasser - Summe	kWh	uint16be	1	1	0		value.energy.consumed		false	false				
+33516	VD-WW-Leistung-Summe-MWh	LA(alle WP) Warmwasser - Summe	MWh	uint16be	1	1	0		value.energy.consumed		false	false				
 33517	VD-Heizen-Laufzeit	Laufzeit Verdichter - Heizen	h	uint16be	1	1	0		value		false	false				
 33518	VD-WW-Laufzeit	Laufzeit Verdichter - Warmwasser	h	uint16be	1	1	0		value		false	false				
 33519	VD-Kuehlen-Laufzeit	Laufzeit Verdichter - Kühlen	h	uint16be	1	1	0		value		false	false				
