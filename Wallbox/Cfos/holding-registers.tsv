@@ -19,7 +19,7 @@ _address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	
 8054	timeperpulse	Zeit zwischen zwei Pulsen (S0)	ms	uint32be	2	1	0		value.interval		true	false	false	false				
 8056	level	Momentaner Eingangswert (S0)		uint16be	1	1	0		value		true	false	false	false				
 8057	meter_flags	Faehigkeits-Flags des Zaehlers		uint16be	1	1	0		value		true	false	false	false				
-8058	energy	Angehaengter Zaehler: Aktiver Import (Ladeenergie)	Wh	uint64be	4	1	0		value.power.consumption		true	false	false	false				
+8058	energy	Angehaengter Zaehler: Aktiver Import (Ladeenergie)	Wh	uint64be	4	1	0		value.energy.consumed		true	false	false	false				
 8062	power	Angehaengter Zaehler: Aktive Leistung (Ladeleistung)	W	uint32be	2	1	0		value.power		true	false	false	false				
 8064	current_l1	Momentaner Strom L1	A	uint32be	2	0.1	0		value		true	false	false	false				
 8066	current_l2	Momentaner Strom L2	A	uint32be	2	0.1	0		value		true	false	false	false				
