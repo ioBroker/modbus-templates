@@ -1762,6 +1762,30 @@
       ]
     },
     {
+      "id": "Wallbox/Alfen Eve (NG9xx)",
+      "category": "Wallbox",
+      "name": "Alfen Eve (NG9xx)",
+      "manufacturer": "Alfen",
+      "models": [
+        "Eve Single Pro-line"
+      ],
+      "description": "Wallbox, Modbus TCP",
+      "readme": "Wallbox/Alfen Eve (NG9xx)/README.md",
+      "files": [
+        {
+          "path": "Wallbox/Alfen Eve (NG9xx)/holding-registers.tsv",
+          "title": "holding-registers",
+          "registerType": "holdingRegs",
+          "registers": 32,
+          "addressing": "raw",
+          "deviceIds": [
+            1,
+            200
+          ]
+        }
+      ]
+    },
+    {
       "id": "Wallbox/Cfos",
       "category": "Wallbox",
       "name": "Cfos",
