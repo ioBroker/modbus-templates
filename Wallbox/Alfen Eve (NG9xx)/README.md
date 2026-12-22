@@ -2,7 +2,7 @@
 
 Holding-Register für Alfen-Wallboxen mit NG9xx-Plattform: Zählerwerte, Ladestatus, Stromlimit, Ladephasen und Angaben zur Station.
 
-Das Lesen läuft an einer Alfen Eve Single Pro-line mit einem Ladepunkt. Das Schreiben (`Set_Max_Current`, `Set_Charge_Phases`) ist nach der Alfen-Dokumentation angelegt und mit ioBroker noch nicht getestet.
+Lesen und Steuern über ioBroker funktionieren an einer Alfen Eve Single Pro-line mit einem Ladepunkt.
 
 ## Voraussetzungen an der Wallbox
 
