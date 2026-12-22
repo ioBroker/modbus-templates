@@ -4,6 +4,14 @@
   "branch": "main",
   "categories": [
     {
+      "id": "Batteriespeicher",
+      "title": {
+        "en": "Battery storage",
+        "de": "Batteriespeicher",
+        "ru": "Аккумуляторные накопители"
+      }
+    },
+    {
       "id": "Energiezaehler",
       "title": {
         "en": "Energy meters",
@@ -53,6 +61,69 @@
     }
   ],
   "templates": [
+    {
+      "id": "Batteriespeicher/Marstek Venus A und D",
+      "category": "Batteriespeicher",
+      "name": "Marstek Venus A / D",
+      "manufacturer": "Marstek",
+      "models": [
+        "Venus A",
+        "Venus D"
+      ],
+      "description": "Battery storage, Modbus TCP or RS485",
+      "readme": "Batteriespeicher/Marstek Venus A und D/README.md",
+      "files": [
+        {
+          "path": "Batteriespeicher/Marstek Venus A und D/holding-registers.tsv",
+          "title": "holding-registers",
+          "registerType": "holdingRegs",
+          "registers": 6,
+          "addressing": "raw"
+        }
+      ]
+    },
+    {
+      "id": "Batteriespeicher/Marstek Venus E Gen 3",
+      "category": "Batteriespeicher",
+      "name": "Marstek Venus E Gen 3",
+      "manufacturer": "Marstek",
+      "models": [
+        "Venus E 3.0"
+      ],
+      "description": "Battery storage, Modbus TCP or RS485",
+      "readme": "Batteriespeicher/Marstek Venus E Gen 3/README.md",
+      "files": [
+        {
+          "path": "Batteriespeicher/Marstek Venus E Gen 3/holding-registers.tsv",
+          "title": "holding-registers",
+          "registerType": "holdingRegs",
+          "registers": 6,
+          "addressing": "raw"
+        }
+      ]
+    },
+    {
+      "id": "Batteriespeicher/Marstek Venus E und C (Gen 1-2)",
+      "category": "Batteriespeicher",
+      "name": "Marstek Venus E / C (Gen 1-2)",
+      "manufacturer": "Marstek",
+      "models": [
+        "Venus E",
+        "Venus E Gen 2.0",
+        "Venus C"
+      ],
+      "description": "Battery storage, Modbus TCP or RS485",
+      "readme": "Batteriespeicher/Marstek Venus E und C (Gen 1-2)/README.md",
+      "files": [
+        {
+          "path": "Batteriespeicher/Marstek Venus E und C (Gen 1-2)/holding-registers.tsv",
+          "title": "holding-registers",
+          "registerType": "holdingRegs",
+          "registers": 6,
+          "addressing": "raw"
+        }
+      ]
+    },
     {
       "id": "Energiezaehler/Carlo Gavazzi EM24",
       "category": "Energiezaehler",
