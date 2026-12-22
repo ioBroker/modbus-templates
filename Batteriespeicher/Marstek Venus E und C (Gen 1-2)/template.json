@@ -1,0 +1,15 @@
+{
+    "name": "Marstek Venus E / C (Gen 1-2)",
+    "manufacturer": "Marstek",
+    "models": [
+        "Venus E",
+        "Venus E Gen 2.0",
+        "Venus C"
+    ],
+    "description": "Battery storage, Modbus TCP or RS485",
+    "files": {
+        "holding-registers.tsv": {
+            "addressing": "raw"
+        }
+    }
+}

@@ -1,0 +1,7 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+32104	Battery_SOC	State of charge	%	uint16be	1	1	0		value.battery		true	false	false	false
+32202	AC_Power	AC power, + discharge / - charge	W	int32be	2	1	0		value.power		true	false	false	false
+42000	RS485_Control_Mode	External control: 21930 = on, 21947 = off		uint16be	1	1	0		level		true	false	false	false
+42010	Force_Mode	0 = stop, 1 = charge, 2 = discharge		uint16be	1	1	0		level		true	false	false	false
+42020	Set_Charge_Power	Charge power	W	uint16be	1	1	0		level		true	false	false	false
+42021	Set_Discharge_Power	Discharge power	W	uint16be	1	1	0		level		true	false	false	false
