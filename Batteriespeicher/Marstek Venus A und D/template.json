@@ -1,0 +1,14 @@
+{
+    "name": "Marstek Venus A / D",
+    "manufacturer": "Marstek",
+    "models": [
+        "Venus A",
+        "Venus D"
+    ],
+    "description": "Battery storage, Modbus TCP or RS485",
+    "files": {
+        "holding-registers.tsv": {
+            "addressing": "raw"
+        }
+    }
+}

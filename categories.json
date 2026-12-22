@@ -1,4 +1,5 @@
 {
+    "Batteriespeicher": { "en": "Battery storage", "de": "Batteriespeicher", "ru": "Аккумуляторные накопители" },
     "Energiezaehler": { "en": "Energy meters", "de": "Energiezähler", "ru": "Счётчики электроэнергии" },
     "Heizungsanlagen": { "en": "Heating systems", "de": "Heizungsanlagen", "ru": "Системы отопления" },
     "Lueftungsanlagen": { "en": "Ventilation systems", "de": "Lüftungsanlagen", "ru": "Вентиляция" },

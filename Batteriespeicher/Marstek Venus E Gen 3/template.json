@@ -1,0 +1,13 @@
+{
+    "name": "Marstek Venus E Gen 3",
+    "manufacturer": "Marstek",
+    "models": [
+        "Venus E 3.0"
+    ],
+    "description": "Battery storage, Modbus TCP or RS485",
+    "files": {
+        "holding-registers.tsv": {
+            "addressing": "raw"
+        }
+    }
+}
