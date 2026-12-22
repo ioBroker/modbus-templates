@@ -1,0 +1,33 @@
+_address	deviceId	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+300	1	Meter_State	Zählerstatus (Bitmaske): 1 = initialisiert, 2 = aktualisiert, 4 = Warnung, 8 = Fehler		uint16be	1	1	0		value		true	false	false	false
+301	1	Meter_Value_Age	Alter des letzten Messwerts	s	uint64be	4	0.001	0		value.interval		true	false	false	false
+305	1	Meter_Type	0 = RTU, 1 = TCP/IP, 2 = UDP, 3 = P1, 4 = anderer		uint16be	1	1	0		value		true	false	false	false
+306	1	Voltage_L1	Spannung L1-N	V	floatbe	2	1	0		value.voltage		true	false	false	false
+308	1	Voltage_L2	Spannung L2-N	V	floatbe	2	1	0		value.voltage		true	false	false	false
+310	1	Voltage_L3	Spannung L3-N	V	floatbe	2	1	0		value.voltage		true	false	false	false
+320	1	Current_L1	Strom L1	A	floatbe	2	1	0		value.current		true	false	false	false
+322	1	Current_L2	Strom L2	A	floatbe	2	1	0		value.current		true	false	false	false
+324	1	Current_L3	Strom L3	A	floatbe	2	1	0		value.current		true	false	false	false
+334	1	Power_Factor	Leistungsfaktor gesamt		floatbe	2	1	0		value		true	false	false	false
+336	1	Frequency	Netzfrequenz	Hz	floatbe	2	1	0		value.frequency		true	false	false	false
+344	1	Power	Ladeleistung gesamt	W	floatbe	2	1	0		value.power		true	false	false	false
+374	1	Energy_Delivered	Geladene Energie (Zählerstand)	kWh	doublebe	4	0.001	0		value.energy.consumed		true	false	false	false
+1200	1	Availability	1 = betriebsbereit, 0 = außer Betrieb		uint16be	1	1	0		value		true	false	false	false
+1201	1	Mode3_State	Ladestatus nach IEC 61851: A = kein Fahrzeug, B1/B2 = verbunden, C2/D2 = lädt, C1/D1 = lädt nicht, E/F = Fehler		string	5	1	0		state		true	false	false	false
+1206	1	Applied_Max_Current	Tatsächlich geltendes Stromlimit	A	floatbe	2	1	0		value.current		true	false	false	false
+1208	1	Max_Current_Valid_Time	Restzeit, bis das geschriebene Stromlimit verfällt	s	uint32be	2	1	0		value.interval		true	false	false	false
+1210	1	Set_Max_Current	Stromlimit vorgeben (schreibbar), muss regelmäßig neu geschrieben werden	A	floatbe	2	1	0		level		true	false	false	false
+1212	1	Safe_Current	Stromlimit, wenn keine Vorgabe mehr kommt	A	floatbe	2	1	0		value.current		true	false	false	false
+1214	1	Setpoint_Accounted_For	1 = das geschriebene Stromlimit wird berücksichtigt, 0 = nicht		uint16be	1	1	0		value		true	false	false	false
+1215	1	Set_Charge_Phases	Anzahl der Ladephasen (schreibbar): 1 oder 3		uint16be	1	1	0		level		true	false	false	false
+100	200	Name	Name der Station		string	17	1	0		state		true	false	false	false
+117	200	Manufacturer	Hersteller		string	5	1	0		state		true	false	false	false
+122	200	Modbus_Table_Version	Version der Registertabelle		uint16be	1	1	0		value		true	false	false	false
+123	200	Firmware_Version	Firmware		string	17	1	0		state		true	false	false	false
+140	200	Platform_Type	Plattform, z. B. NG910		string	17	1	0		state		true	false	false	false
+157	200	Serial_Number	Seriennummer		string	11	1	0		state		true	false	false	false
+174	200	Uptime	Zeit seit dem letzten Start	s	uint64be	4	0.001	0		value.interval		true	false	false	false
+1100	200	Station_Max_Current	Aktuelles Stromlimit der Station	A	floatbe	2	1	0		value.current		true	false	false	false
+1102	200	Temperature	Temperatur der Platine (nicht der Umgebung)	°C	floatbe	2	1	0		value.temperature		true	false	false	false
+1104	200	OCPP_State	Verbindung zum Backend (OCPP)		uint16be	1	1	0		value		true	false	false	false
+1105	200	Number_Of_Sockets	Anzahl der Ladepunkte		uint16be	1	1	0		value		true	false	false	false
