@@ -8,7 +8,7 @@ _address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	
 40142	Spannung_L3	Spannung L3-N	V	floatbe	2	1	0		value.voltage		true	false	false	false				
 40144	Erzeugung	Watts	W	floatbe	2	1	0		value.power		true	false	false	false				
 40146	Netzfrequenz	Netzfrequenz	Hz	floatbe	2	1	0		value.frequency		true	false	false	false				
-40154	GesamtErtrag	WattHours	kWh	floatbe	2	0.001	0		value.power.consumption		true	false	false	false				
+40154	GesamtErtrag	WattHours	kWh	floatbe	2	0.001	0		value.energy.produced		true	false	false	false				
 40160	DC-Erzeugung	Watts	W	floatbe	2	1	0		value.power		true	false	false	false				
 40162	Temperatur	Cabinet Temperature	°C	floatbe	2	1	0		value.temperature		true	false	false	false				
 40170	Betriebszustand	1=Off 2=Sleeping 3=Starting 4=MPPT 5=Throttled 6=ShuttingDown 7=Fault 8=Standby		uint16be	1	1	0		value		true	false	false	false				
