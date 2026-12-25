@@ -832,7 +832,7 @@
           "registerType": "holdingRegs",
           "registers": 104,
           "addressing": "raw",
-          "warnings": 3
+          "warnings": 1
         }
       ]
     },
