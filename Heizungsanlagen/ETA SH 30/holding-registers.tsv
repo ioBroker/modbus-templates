@@ -1,0 +1,59 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale	sanitize	sanitizeAction	minValidValue	maxValidValue
+1000	Kessel	Kessel	°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1002	Rücklauf		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1004	Abgas		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1006	Abgasgebläse		U/min	int32be	2	1	0		level		true	false	false	false	false	keepLastValid		
+1008	Kesselpumpe			int32be	2	0,1	0		switch		true	false	false	false	false	keepLastValid		
+1010	Puffer oben		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1012	Puffer unten		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1014	Heizung Vorlauf		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1016	akt.Raumtemperatur		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1018	Raum Solltemperatur	Temperatur Heizbetrieb	°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1020	Puffer Ladezustand		%	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1026	Kollektor		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1028	Warmwasser		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1030	Warmwasser Durchfluß		l/min	int32be	2	0,001	0		level		true	false	false	false	false	keepLastValid		
+1034	Sekundärpumpe	Drehzahl nur lesbar	%	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1036	Sekundär Vorlauf		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1038	Warmwasser Primärer Rücklauf		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1040	Warmwasser Primärer Vorlauf		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1042	Solar Durchfluß		l/min	int32be	2	0,001	0		level		true	false	false	false	false	keepLastValid		
+1044	Puffer Mitte		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1048	Restwärmenutzung		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1050	Heizkreispumpe			int32be	2	1	0		level		true	false	false	false	false	keepLastValid		
+1054	Außentemperatur		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1056	Taste Absenken	Absenken		int32be	2	1	0		switch		true	false	false	false	false	keepLastValid		
+1058	Taste Automatik Dauer	Zeitautomatik		int32be	2	1	0		switch		true	false	false	false	false	keepLastValid		
+1064	Kollektor Max		°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1066	Heizzeiten			int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1068	Schaltzustand			int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1072	Mindestöffnung Restwärme		%	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1076	Taste Sommer/Winter	Sommerbetrieb		int32be	2	1	0		switch		true	false	false	false	false	keepLastValid		
+1078	Heizlast		W	int32be	2	1	0		level		true	false	false	false	false	keepLastValid		
+1080	Heizkreis			int32be	2	1	0		level		true	false	false	false	false	keepLastValid		
+1082	Heizkreispumpe1			int32be	2	1	0		switch		true	false	false	false	false	keepLastValid		
+1086	Schichtladeventil Solar Ein Aus			int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1088	Kessel Ergänzung			int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1090	Schichtlade Oben/Unten			int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1092	Primär Vorlauf Solar		°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1094	Primär Rücklauf Solar		°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1096	Kollektorpumpe		°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1098	Kesselpumpe Anzeige	Kesselpumpe		int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1100	Wärmemenge total		kWh	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1102	Wärmemenge heute		kWh	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1104	Montag Zeitfenster1		°C	int32be	2	0,1	0		switch		true	false	false	false	false	keepLastValid		
+1106	Energieertrag  Momentan		kW	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1108	Temp außerhalb  Heizzeit Montag	 Absenkung Montag	°C	int32be	2	0,1	0		level		true	false	false	false	false	keepLastValid		
+1110	Taste Solarsekundärpumpe	Drehzahl lesen-beschreiben		int32be	2	0,1	0		switch		true	false	false	false	false	keepLastValid		
+1112	Rücklaulmischer Position	Öffnungsgrad	%	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1114	Restsauerstoff	Kessel RestSauerstoff	%	int32be	2	0,01	0		state		true	false	false	false	false	keepLastValid		
+1116	Soll Vorlauf Heizung	Soll Vorlauf Heizung	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1118	Temp außerhalb  Heizzeit Dienstag	 Absenkung Dienstag	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1120	Temp außerhalb  Heizzeit Mittwoch	Absenkung Mittwoch	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1122	Temp außerhalb  Heizzeit Donnerstag	Absenkung Donnerstag	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1124	Temp außerhalb  Heizzeit  Freitag	Absenkung Freitag	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1126	Temp außerhalb Heizzeit  Samstag	Absenkung Samstag	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1128	Temp außerhalb Heizzeit  Sonntag	Absenkung Sonntag	°C	int32be	2	0,1	0		state		true	false	false	false	false	keepLastValid		
+1130	Taste Ladestrategie Solar	Ladestrategie		int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1132	Glutabbrand Zähler	Glutabbrand Zähler		int32be	2	1	0		state		true	false	false	false	false	keepLastValid		
+1134	Messung	Messung		int32be	2	1	0		state		true	false	false	false	false	keepLastValid		

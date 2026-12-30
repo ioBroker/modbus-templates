@@ -1,0 +1,13 @@
+{
+    "name": "ETA Heiztechnik SH 30",
+    "manufacturer": "ETA Heiztechnik",
+    "models": ["SH 30"],
+    "description": "Holzvergaserkessel aus Österreich",
+    "files": {
+        "holding-registers.tsv": {
+            "registerType": "holdingRegs",
+            "title": "SH 30 Holding-Register",
+            "addressing": "raw"
+        }
+    }
+}
